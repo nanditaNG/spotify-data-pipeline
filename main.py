@@ -3,7 +3,7 @@ import pandas as pd
 from spotipy.oauth2 import SpotifyClientCredentials
 
 #setting up credentials
-client_credentials_manager = SpotifyClientCredentials(client_id = "6f448a830e2c4c9bb888a33a177bcb8b", client_secret = "26d9570a64094f208f0393133b7be117")
+client_credentials_manager = SpotifyClientCredentials(client_id = "", client_secret = "")
 
 #creating spotify object to extract data from Spotify API
 sp = spotipy.Spotify(client_credentials_manager = client_credentials_manager)
